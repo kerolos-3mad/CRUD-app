@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom'
 function SideBar() {
     return (
         <div className='sidebar-content'>
-            <ul className='list unstyled'>
+            <ul className='list-unstyled'>
                 <li>
                     <Link to={'/products'}>Get all products</Link>
                 </li>
