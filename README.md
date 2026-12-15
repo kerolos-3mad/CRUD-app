@@ -1,19 +1,27 @@
-# React + Vite
+# Product Manager (React CRUD)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A product management dashboard built with React, using a REST API served by json-server.
 
-Currently, two official plugins are available:
+## Features
+- List all products in a table
+- View product details
+- Add a new product (form validation, loading and error states)
+- Delete a product with a confirmation dialog (SweetAlert)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React 19 · Vite · React Router · Axios · Bootstrap 5 · json-server
 
-## React Compiler
+## Getting Started
+\`\`\`bash
+git clone <repo-url>
+cd crud
+npm install
+npm run server   # API on http://localhost:3000
+npm run dev      # App on http://localhost:5173
+\`\`\`
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Roadmap
+- [ ] Edit product
+- [ ] Shopping cart (Context API)
+- [ ] Express + PostgreSQL backend
+- [ ] Deployment
