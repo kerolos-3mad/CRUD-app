@@ -1,4 +1,3 @@
-import ProductDetails from '../pages/ProductDetails'
 import './sidebar.css'
 import { Link } from 'react-router-dom'
 
