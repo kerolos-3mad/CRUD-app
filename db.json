@@ -303,7 +303,7 @@
       "title": "Formal for Men",
       "isNew": false,
       "oldPrice": "500",
-      "price": 490,
+      "price": 500,
       "discountedPrice": 441,
       "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla non magni facili blanditiis molestias soluta eveniet illum accusantium eius mollitia eligendi, ex iste doloribus magnam.",
       "category": "men",
@@ -318,5 +318,6 @@
       "image": "https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg",
       "rating": 5
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

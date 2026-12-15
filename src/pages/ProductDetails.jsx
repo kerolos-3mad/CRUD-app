@@ -5,9 +5,12 @@ import './Product.css'
 function ProductDetails() {
     const { productID } = useParams()
     const [product, setProduct] = useState(null)
+    const [loading, setLoading] = useState(true)
 
     useEffect(() => {
-        fetch(`http://localhost:3000/products/`)
+        setLoading(true)
+
+        fetch(`http://localhost:3000/products/${productID}`)
             .then((res) => {
                 if (!res.ok) throw new Error('Failed to load product')
                 return res.json()
@@ -17,10 +20,15 @@ function ProductDetails() {
                 console.error(error)
                 setProduct(null)
             })
+            .finally(() => setLoading(false))
     }, [productID])
 
+    if (loading) {
+        return <h1>Loading product...</h1>
+    }
+
     if (!product) {
-        return <h1>Loading or product not found</h1>
+        return <h1>Product not found</h1>
     }
 
     return (
