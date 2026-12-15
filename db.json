@@ -323,18 +323,6 @@
       "title": "men pants",
       "price": 200,
       "description": "jeans"
-    },
-    {
-      "id": "pblZtMohsRQ",
-      "title": "men pants",
-      "price": 200,
-      "description": "jeans pants"
-    },
-    {
-      "title": "fafasf",
-      "price": 33,
-      "description": "lorem30",
-      "id": "KkvSLK5SQbw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
