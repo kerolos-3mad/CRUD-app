@@ -1,0 +1,79 @@
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.product-actions .product-action {
+    min-height: 34px;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.product-actions .product-action:hover {
+    transform: translateY(-1px);
+}
+
+.product-actions .product-action:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.28);
+    outline-offset: 2px;
+}
+
+.product-actions .product-action--delete {
+    color: #b42318;
+    background: #fff1f0;
+    border-color: #fecdca;
+}
+
+.product-actions .product-action--delete:hover {
+    color: #912018;
+    background: #ffe4e2;
+    border-color: #fda29b;
+}
+
+.product-actions .product-action--view {
+    color: #175cd3;
+    background: #eff8ff;
+    border-color: #b2ddff;
+}
+
+.product-actions .product-action--view:hover {
+    color: #1849a9;
+    background: #d1e9ff;
+    border-color: #84caff;
+}
+
+.product-actions .product-action--add {
+    color: #067647;
+    background: #ecfdf3;
+    border-color: #abefc6;
+}
+
+.product-actions .product-action--add:hover {
+    color: #05603a;
+    background: #d1fadf;
+    border-color: #75e0a7;
+}
+
+.product-details-image {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-actions .product-action {
+        transition: none;
+    }
+
+    .product-actions .product-action:hover {
+        transform: none;
+    }
+}
